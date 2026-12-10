@@ -6,7 +6,7 @@ const s=6,a="a",t="a.md",n="البدء",e="getting_started",i="/images/part-6.sv
 <p>لا تحتاج إلى التسجيل للدراسة في المقرر. لا يمكنك التسجيل إلا بعد إكمال المقرر، انظر <em>الحصول على نقاط ECTS والشهادة</em> أدناه.</p>
 <h3 id="المساعدة-في-التمارين-أو-الأمور-العملية-للمقرر">المساعدة في التمارين أو الأمور العملية للمقرر</h3>
 <p>للمقرر مجموعة Discord نناقش فيها كل ما يتعلق بالمقرر. الدعم متاح على مدار الساعة تقريباً، والنقاش باللغتين الإنجليزية والفنلندية.</p>
-<p>انضم إلى قناة Full stack open على Discord: <a href="https://study.cs.helsinki.fi/discord/join/fullstack">https://study.cs.helsinki.fi/discord/join/fullstack</a></p>
+<p>انضم إلى قناة Full stack open على Discord: <a href="https://study.cs.helsinki.fi/discord/join/fullstack">https://study.cs.helsinki.fi/discord/join/fullstack</a></p>
 <p><em><strong>يُحظر</strong> كل تعليق غير لائق أو مهين أو تمييزي على القناة، وسيُتخذ إجراء ضد صاحب التعليق.</em></p>
 <h3 id="تسليم-التمارين">تسليم التمارين</h3>
 <p>يحتوي هذا الجزء من المقرر على 29 تمريناً، ويجب إكمالها جميعاً للحصول على التقييم.</p>
@@ -70,4 +70,5 @@ const s=6,a="a",t="a.md",n="البدء",e="getting_started",i="/images/part-6.sv
 <p>هذه المادة مرخّصة بموجب <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.en">Creative Commons BY-NC-SA 4.0</a>، لذا يمكنك استخدام المادة وتوزيعها بحرية ما دمت تذكر المنشئين الأصليين. إذا أجريت تغييرات على المادة وأردت توزيع النسخة المعدّلة، فيجب ترخيصها بالترخيص نفسه. يُحظر استخدام المادة لأغراض تجارية دون إذن.</p>
 <div class="tasks">
 <p><strong>0. تمرين تمهيدي</strong></p>
-</div>`,o={part:6,letter:"a",file:t,title:n,slug:e,mainImage:i,headings:p,html:l};export{o as default,t as file,p as headings,l as html,a as letter,i as mainImage,s as part,e as slug,n as title};
+</div>
+`,o={part:6,letter:"a",file:t,title:n,slug:e,mainImage:i,headings:p,html:l};export{o as default,t as file,p as headings,l as html,a as letter,i as mainImage,s as part,e as slug,n as title};

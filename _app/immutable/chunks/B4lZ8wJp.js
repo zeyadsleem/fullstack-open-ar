@@ -1,4 +1,4 @@
-const r=11,a="e",e="e.md",t="الحفاظ على اللون الأخضر",n="keeping_green",p="/images/part-11.svg",i=[{depth:2,id:"الحفاظ-على-اللون-الأخضر",text:"الحفاظ على اللون الأخضر"},{depth:3,id:"العمل-بطلبات-السحب",text:"العمل بطلبات السحب"},{depth:3,id:"الإصدارات",text:"الإصدارات"},{depth:3,id:"ملاحظة-حول-استخدام-إجراءات-الطرف-الثالث",text:"ملاحظة حول استخدام إجراءات الطرف الثالث"},{depth:3,id:"أبق-الفرع-الرئيسي-محميا",text:"أبقِ الفرع الرئيسي محمياً"}],o=`<h2 id="الحفاظ-على-اللون-الأخضر">الحفاظ على اللون الأخضر</h2>
+const a=11,r="e",e="e.md",n="الحفاظ على اللون الأخضر",t="keeping_green",p="/images/part-11.svg",i=[{depth:2,id:"الحفاظ-على-اللون-الأخضر",text:"الحفاظ على اللون الأخضر"},{depth:3,id:"العمل-بطلبات-السحب",text:"العمل بطلبات السحب"},{depth:3,id:"الإصدارات",text:"الإصدارات"},{depth:3,id:"ملاحظة-حول-استخدام-إجراءات-الطرف-الثالث",text:"ملاحظة حول استخدام إجراءات الطرف الثالث"},{depth:3,id:"أبق-الفرع-الرئيسي-محميا",text:"أبقِ الفرع الرئيسي محمياً"}],o=`<h2 id="الحفاظ-على-اللون-الأخضر">الحفاظ على اللون الأخضر</h2>
 <p>يجب أن يظل الفرع الرئيسي من شيفرتك <em>أخضر</em> دائماً. وأن تكون الشيفرة خضراء يعني أن جميع خطوات خط أنابيب البناء لديك يجب أن تكتمل بنجاح: يجب أن يُبنى المشروع بنجاح، وأن تُشغَّل الاختبارات دون أخطاء، وألّا يكون لدى مدقّق الشيفرة (linter) ما يشتكي منه، وهكذا.</p>
 <p>لماذا يعدّ هذا مهماً؟ على الأرجح ستنشر شيفرتك إلى بيئة الإنتاج من فرعك الرئيسي تحديداً. أي إخفاقات في الفرع الرئيسي تعني أنه لا يمكن نشر ميزات جديدة إلى الإنتاج حتى تُحلّ المشكلة. وأحياناً ستكتشف خطأً مزعجاً في الإنتاج لم يلتقطه خط أنابيب CI/CD. في هذه الحالات، تريد أن تكون قادراً على إرجاع بيئة الإنتاج إلى commit سابق بطريقة آمنة.</p>
 <p>فكيف تحافظ على فرعك الرئيسي أخضر إذن؟ تجنّب إجراء commit لأي تغييرات مباشرة في الفرع الرئيسي. بدلاً من ذلك، أجرِ commit لشيفرتك على فرع مبني على أحدث نسخة ممكنة من الفرع الرئيسي. وبمجرد أن ترى أن الفرع جاهز للدمج في الرئيسي، تُنشئ طلب سحب (Pull Request) على GitHub، ويُشار إليه أيضاً بـ PR.</p>
@@ -93,9 +93,15 @@ const r=11,a="e",e="e.md",t="الحفاظ على اللون الأخضر",n="kee
 <p>يلزم على الأقل تفعيل «Require status checks to pass before merging» لتستفيد استفادة كاملة من قوة GitHub Actions. كما أن اشتراط «Require branches to be up to date before merging» فكرة جيدة. ثم ما عليك سوى إضافة الفحوصات المطلوبة:</p>
 <p><img src="/images/mooc/ea1f060d5d5b.webp" alt="صورة توضيحية"></p>
 <p>لاحظ أن <em>الفحوصات</em> تطابق أسماء المهام في سير العمل لديك، لذا فإن مهمتي معرّفة كما يلي:</p>
-<pre><code>jobs:&lt;br&gt;  deployment_pipeline: // HIGHLIGHT LINE&lt;br&gt;    runs-on: ubuntu-latest&lt;br&gt;    steps:&lt;br&gt;      - uses: actions/checkout@v6&lt;br&gt;    # ....
+<pre><code>jobs:
+deployment_pipeline:
+runs-on: ubuntu-latest
+steps:
+- uses: actions/checkout@v6
+# ....
+
 </code></pre>
 <div class="tasks">
 <p><strong>17. إضافة الحماية إلى فرعك الرئيسي</strong></p>
 </div>
-`,s={part:11,letter:"e",file:e,title:t,slug:n,mainImage:p,headings:i,html:o};export{s as default,e as file,i as headings,o as html,a as letter,p as mainImage,r as part,n as slug,t as title};
+`,s={part:11,letter:"e",file:e,title:n,slug:t,mainImage:p,headings:i,html:o};export{s as default,e as file,i as headings,o as html,r as letter,p as mainImage,a as part,t as slug,n as title};
