@@ -1,10 +1,17 @@
 <script>
   import { chapterPath, partPath } from '$lib/content.js';
   import { withBase } from '$lib/html.js';
+  import quizMap from '$lib/quiz-map.json';
 
   let { data } = $props();
 
   const { part, chapter, content, prev, next } = $derived(data);
+
+  // the quiz container is part of the app, so hydration cannot drop it
+  const quizFile = $derived.by(() => {
+    const file = quizMap.quizzes?.[`/part${part.part}/${chapter.slug}/`];
+    return file ? '../../quiz/' + file : null;
+  });
 
   let activeId = $state('');
 
@@ -67,6 +74,10 @@
       <div class="course-content">
         {@html withBase(content?.html) || ''}
       </div>
+
+      {#if quizFile}
+        <div class="aq-embed" data-quiz={quizFile}></div>
+      {/if}
 
       <div class="prev-next">
         {#if prev}
