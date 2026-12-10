@@ -1,0 +1,55 @@
+{
+  "id": "part14/databases_migrations_and_relations",
+  "title": "قواعد البيانات والترحيلات والعلاقات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "serverless-memory",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا تفشل طريقة تخزين الملاحظات في مصفوفة JavaScript داخل الذاكرة عند النشر على Vercel؟",
+      "options": [
+        "لأن مكوّنات الخادم وإجراءات الخادم تعمل كدوال بلا خادم لا تتشارك الذاكرة، وقد تُوقف النسخة بعد خمول فتُفقد البيانات",
+        "لأن Vercel لا يدعم JavaScript",
+        "لأن المصفوفة أكبر من الحد المسموح",
+        "لأن مكوّنات الخادم لا تستطيع القراءة من المصفوفات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«والسبب أن مكوّنات الخادم وإجراءات الخادم تعمل على Vercel كـدوال بلا خادم (serverless functions). وقد يتولّى معالجة كل طلب نسخة مختلفة من الدالة، وهذه النسخ لا تتشارك الذاكرة... فسيُوقف تشغيلها في النهاية بعد فترة خمول، وتُفقد كل البيانات الموجودة في الذاكرة»."
+    },
+    {
+      "id": "vercel-postgres",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما Vercel Postgres؟",
+      "options": [
+        "قاعدة بيانات PostgreSQL مُدارة يوفّرها Vercel وتعمل بقوة Neon، وتتكامل بسلاسة مع عمليات النشر على Vercel",
+        "قاعدة بيانات NoSQL من نوع MongoDB",
+        "خدمة تخزين ملفات ثابتة",
+        "أداة ORM لـNext.js"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يوفّر Vercel قاعدة بيانات PostgreSQL مُدارة تُسمّى Vercel Postgres، وتعمل بقوة Neon. إنها قاعدة بيانات PostgreSQL بلا خادم تتكامل بسلاسة مع عمليات النشر على Vercel»."
+    },
+    {
+      "id": "why-drizzle",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا يُستخدم Drizzle ORM في هذا الجزء بدلاً من Sequelize؟",
+      "options": [
+        "لأنه صُمّم بحيث يكون TypeScript مواطناً من الدرجة الأولى، فمخطط قاعدة البيانات يُعرَّف بـTypeScript وتكون نتائج الاستعلامات منوّعة بالكامل",
+        "لأنه أسرع في كل الحالات",
+        "لأن Sequelize لا يدعم PostgreSQL",
+        "لأنه لا يحتاج إلى قاعدة بيانات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«صُمّم Drizzle بحيث يكون TypeScript مواطناً من الدرجة الأولى. فمخطط قاعدة البيانات يُعرَّف بـTypeScript، ويولّد Drizzle نتائج استعلامات منوّعة بالكامل تلقائياً»، كما يوفّر دعماً جيداً للبيئات بلا خادم مثل Vercel."
+    }
+  ]
+}

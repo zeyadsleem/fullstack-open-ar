@@ -1,0 +1,55 @@
+{
+  "id": "part5/react_router_ui_frameworks",
+  "title": "React Router ومكتبات الواجهات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "why-router",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا لا يكفي تتبّع الصفحة الحالية في حالة التطبيق دون مكتبة توجيه؟",
+      "options": [
+        "لأن عنوان URL يبقى كما هو مهما تغيّر العرض، فلا يمكن حفظ الصفحات في المفضلة ولا يعمل زر الرجوع بشكل منطقي",
+        "لأن حالة التطبيق لا يمكن أن تحمل نصاً",
+        "لأن React يمنع تغيير الحالة في هذه الحالة",
+        "لأن المتصفح يعيد تحميل الصفحة عند كل تغيير للحالة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يبقى عنوان URL للموقع كما هو حتى عندما تكون في عرض مختلف. ينبغي أن يكون لكل عرض عنوان URL خاص به... علاوة على ذلك، لا يعمل زر الرجوع في المتصفح بشكل منطقي إذا لم تكن للصفحات عناوين خاصة بها»."
+    },
+    {
+      "id": "browserrouter",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يستخدمه `BrowserRouter` لإبقاء الواجهة متزامنة مع عنوان URL؟",
+      "options": [
+        "واجهة history في HTML5، أي `pushState` و`replaceState` وحدث `popstate`",
+        "طلبات HTTP GET إلى الخادم عند كل تنقّل",
+        "تخزين العنوان في `localStorage`",
+        "حدث `hashchange` فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«BrowserRouter هو Router يستخدم واجهة history في HTML5 (pushState وreplaceState وحدث popstate) لإبقاء واجهة المستخدم متزامنة مع عنوان URL»، فلا يُحمّل المتصفح محتوى جديداً من الخادم."
+    },
+    {
+      "id": "useparams",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كيف يصل مكوّن صفحة الملاحظة الواحدة إلى قيمة المعامل `:id` في المسار؟",
+      "options": [
+        "باستخدام دالة `useParams` من React Router",
+        "بقراءة `window.location.search` يدوياً",
+        "عبر prop يُمرَّر من الخادم",
+        "باستخدام `useState`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكنه الوصول إلى الجزء الفريد من عنوان URL، وتحديداً id الملاحظة المراد عرضها، باستخدام دالة React Router المسماة useParams»."
+    }
+  ]
+}

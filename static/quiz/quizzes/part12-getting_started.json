@@ -1,0 +1,53 @@
+{
+  "id": "part12/getting_started",
+  "title": "البدء",
+  "version": 1,
+  "questions": [
+    {
+      "id": "containers-focus",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما موضوع هذا الجزء؟",
+      "options": [
+        "تغليف الشيفرة في وحدات برمجية قياسية تُسمى الحاويات (containers) واستخدامها لإنشاء بيئات تنفيذ ثابتة",
+        "كتابة اختبارات الوحدة",
+        "بناء واجهات React Native",
+        "إدارة قواعد البيانات العلائقية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«في هذا الجزء، سنتعلّم كيفية تغليف الشيفرة في وحدات برمجية قياسية تُسمى الحاويات (containers)... سنستخدم الحاويات لإنشاء بيئات تنفيذ ثابتة لمشاريع Node.js وReact الخاصة بنا»."
+    },
+    {
+      "id": "four-folders",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي مجلدات يجب أن توجد في جذر مستودع التسليم لهذا الجزء؟",
+      "options": [
+        "`answers` و`todo-app` و`todo-tests` و`.github`",
+        "`src` و`public` و`tests` و`docs`",
+        "`client` و`server` و`db` و`logs`",
+        "`answers` و`src` و`dist` و`node_modules`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ينبغي أن توجد أربعة مجلدات في جذر مستودع التسليم الخاص بك: answers التي ستحتوي على إجابات التمارين غير المتعلقة بالبرمجة، todo-app...، todo-tests...، .github التي تحتوي على تعريفات GitHub Action»."
+    },
+    {
+      "id": "parts-1-5",
+      "type": "true-false",
+      "difficulty": 1,
+      "prompt": "لا يُشترط قبل هذا الجزء سوى إكمال الأجزاء الأساسية من 1 إلى 5، مع معرفة أساسية بـNode وExpress وReact.",
+      "options": [
+        "صحيح",
+        "خطأ"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ستحتاج إلى معرفة أساسية بـNode وExpress وReact. يُشترط إكمال الأجزاء الأساسية فقط، من 1 إلى 5، قبل هذا الجزء»، وعدد تمارين الجزء 24 تمريناً."
+    }
+  ]
+}

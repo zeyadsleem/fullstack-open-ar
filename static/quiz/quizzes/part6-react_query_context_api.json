@@ -1,0 +1,53 @@
+{
+  "id": "part6/react_query_context_api",
+  "title": "React Query وContext API",
+  "version": 1,
+  "questions": [
+    {
+      "id": "usequery-args",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما الحقلان اللذان يتلقّاهما استدعاء `useQuery` كمعامل؟",
+      "options": [
+        "`queryKey` و `queryFn`",
+        "`url` و `method`",
+        "`state` و `setState`",
+        "`key` و `children`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يتلقّى استدعاء useQuery كمعامل كائناً فيه الحقلان queryKey و queryFn. قيمة الحقل queryKey هي مصفوفة تحتوي على النص notes، وهي تعمل بمنزلة مفتاح للاستعلام المعرَّف»."
+    },
+    {
+      "id": "invalidate",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بعد إضافة ملاحظة جديدة بنجاح، لماذا لا تظهر الملاحظة على الشاشة قبل أي تعديل إضافي؟",
+      "options": [
+        "لأن TanStack Query لا يعرف أن بيانات الاستعلام قديمة، فيجب إبطال الاستعلام ذي المفتاح `notes` في دالة `onSuccess`",
+        "لأن الخادم لا يعيد الملاحظة الجديدة",
+        "لأن `fetch` لا يدعم طلبات POST",
+        "لأن المكوّن لا يُعاد عرضه أبداً"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لكي نعرض الملاحظة الجديدة أيضاً، علينا إخبار TanStack Query بأن النتيجة القديمة للاستعلام الذي مفتاحه النص notes ينبغي إبطالها... وهذا بدوره يجعل TanStack Query يحدّث تلقائياً الاستعلام»."
+    },
+    {
+      "id": "no-usestate",
+      "type": "true-false",
+      "difficulty": 2,
+      "prompt": "بعد إدارة البيانات المسترجَعة من الخادم بـ TanStack Query، لم يعد التطبيق بحاجة إلى استخدام `useState` و`useEffect` لجلب الملاحظات وعرضها.",
+      "options": [
+        "صحيح",
+        "خطأ"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يسترجع التطبيق البيانات من الخادم ويعرضها على الشاشة دون استخدام خطافات React useState وuseEffect المستخدمة في الفصول 2-5 على الإطلاق... ولم يعد التطبيق بحاجة إلى الحالة المعرَّفة بخطاف useState في React إطلاقاً»."
+    }
+  ]
+}

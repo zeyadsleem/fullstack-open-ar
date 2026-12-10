@@ -1,0 +1,55 @@
+{
+  "id": "part10/react_native_basics",
+  "title": "أساسيات React Native",
+  "version": 1,
+  "questions": [
+    {
+      "id": "text-only-children",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المكوّن الوحيد في React Native الذي يمكن أن يحتوي على أبناء نصية؟",
+      "options": [
+        "`Text`",
+        "`View`",
+        "`Pressable`",
+        "`TextInput`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«مكوّن Text هو المكوّن الوحيد في React Native الذي يمكن أن يحتوي على أبناء نصية»، وهذا يعني أنه لا يمكن استبدال Text بـView في المثال الذي يعرض نصاً."
+    },
+    {
+      "id": "expo-install",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا يُوصى باستخدام `npx expo install` بدل `npm install` عند تثبيت مكتبات Expo وReact Native؟",
+      "options": [
+        "لأنه يتيح لواجهة سطر أوامر Expo اختيار إصدار من المكتبة يتوافق مع المشروع وإصدار SDK الخاص به",
+        "لأن `npm install` لا يعمل في مشاريع React Native",
+        "لأنه يثبّت المكتبات عالمياً",
+        "لأنه يترجم الشيفرة إلى شيفرة أصلية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«عند تثبيت مكتبات Expo وReact Native، يُوصى باستخدام الأمر npx expo install بدلاً من ذلك. فهذا يتيح لواجهة سطر أوامر Expo اختيار إصدار من المكتبة يتوافق مع المشروع وإصدار SDK الخاص به»، وإذا لم يتعرّف Expo على الحزمة يعود إلى npm install."
+    },
+    {
+      "id": "view-is-div",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "أي عنصر DOM يقابله مكوّن `View` في React Native؟",
+      "options": [
+        "`<div>`",
+        "`<button>`",
+        "`<input>`",
+        "`<h1>`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«مكوّن View هو لبنة بناء واجهة المستخدم الأساسية المشابهة لعنصر <div>»، أما TextInput فيشبه <input> وPressable يشبه <button>."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "part9/getting_started",
+  "title": "البدء",
+  "version": 1,
+  "questions": [
+    {
+      "id": "what-is-ts",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما TypeScript كما يقدّمها هذا الفصل؟",
+      "options": [
+        "مجموعة فائقة مفتوحة المصدر ومكتوبة الأنواع (typed superset) من JavaScript، طوّرتها Microsoft وتُترجم إلى JavaScript عادية",
+        "لغة برمجة جديدة لا علاقة لها بـ JavaScript",
+        "مكتبة واجهات مستخدم مثل React",
+        "أداة تجميع حزم مثل Vite"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يدور هذا الجزء بأكمله حول TypeScript: مجموعة فائقة مفتوحة المصدر ومكتوبة الأنواع (typed superset) من JavaScript، طوّرتها Microsoft وتُترجم إلى JavaScript عادية»."
+    },
+    {
+      "id": "ts-exercises",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كم تمريناً يحتوي الجزء التاسع، وما شرط التقييم؟",
+      "options": [
+        "35 تمريناً، ويجب إكمال جميعها",
+        "29 تمريناً، ومعظمها يكفي",
+        "22 تمريناً، وكلها اختيارية",
+        "35 تمريناً، ولا تحتاج تسليماً"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يحتوي هذا الجزء من المقرر على 35 تمريناً، ويجب إكمال جميعها للحصول على التقييم»."
+    },
+    {
+      "id": "copy-fs-typescript",
+      "type": "true-false",
+      "difficulty": 1,
+      "prompt": "تُنسخ محتويات مستودع `fs-typescript` إلى مستودع التسليم، ولا يجوز تغيير بنية المجلدات أو حذف أي شيء منها.",
+      "options": [
+        "صحيح",
+        "خطأ"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«انسخ كل محتوى https://github.com/fullstack-hy2020/fs-typescript إلى مستودع التسليم الخاص بك. لا ينبغي أن تغيّر بنية المجلدات أو تحذف أي شيء منها. يجب أن يوجد كل تمرين في المجلد الصحيح بالضبط!»."
+    }
+  ]
+}
