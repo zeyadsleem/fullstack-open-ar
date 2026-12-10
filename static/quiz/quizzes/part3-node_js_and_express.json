@@ -1,0 +1,55 @@
+{
+  "id": "part3/node_js_and_express",
+  "title": "Node.js وExpress",
+  "version": 1,
+  "questions": [
+    {
+      "id": "no-transpile-backend",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا يمكن استخدام أحدث ميزات JavaScript في الواجهة الخلفية مع Node دون ترجمة الشيفرة؟",
+      "options": [
+        "لأن أحدث إصدار من Node يدعم الغالبية العظمى من أحدث ميزات JavaScript، بخلاف المتصفحات",
+        "لأن Node يترجم الشيفرة تلقائياً بـ Babel",
+        "لأن الواجهة الخلفية لا تستخدم JavaScript",
+        "لأن الترجمة مطلوبة فقط في بيئة الإنتاج"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«الوضع مختلف مع JavaScript العاملة في الواجهة الخلفية. يدعم أحدث إصدار من Node الغالبية العظمى من أحدث ميزات JavaScript، لذا يمكننا استخدام أحدث الميزات دون الحاجة إلى ترجمة شيفرتنا»."
+    },
+    {
+      "id": "commonjs",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي نظام وحدات يستخدمه Node.js في هذه الدورة، ولماذا؟",
+      "options": [
+        "CommonJS، لأن منظومة Node احتاجت الوحدات قبل وقت طويل من دعم JavaScript لها في مواصفات اللغة",
+        "وحدات ES6، لأنها الأحدث دائماً",
+        "AMD، لأنه يعمل في المتصفح والخادم",
+        "لا يستخدم Node أي نظام وحدات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يستخدم Node.js وحدات CommonJS. والسبب في ذلك أن منظومة Node احتاجت الوحدات قبل وقت طويل من دعم JavaScript لها في مواصفات اللغة»، ورغم دعم Node لوحدات ES6 حالياً فالدعم ليس مثالياً تماماً."
+    },
+    {
+      "id": "json-stringify",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا تُستخدم الدالة `JSON.stringify(notes)` قبل استدعاء `response.end()`؟",
+      "options": [
+        "لأن `response.end()` تتوقع نصاً أو مخزوناً (buffer) لإرساله كجسم للاستجابة",
+        "لأنها تضبط ترويسة `Content-Type` تلقائياً",
+        "لأنها تتحقق من صحة بيانات JSON",
+        "لأنها تحوّل الطلب إلى طلب غير متزامن"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تتحول مصفوفة notes إلى نص بصيغة JSON بواسطة الدالة JSON.stringify(notes). هذا ضروري لأن الدالة response.end() تتوقع نصاً أو مخزوناً (buffer) لإرساله كجسم للاستجابة»."
+    }
+  ]
+}

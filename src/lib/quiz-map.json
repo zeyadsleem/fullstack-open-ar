@@ -1,6 +1,21 @@
 {
   "host": ".course-content",
   "quizzes": {
-    "/part1/introduction_to_react/": "quizzes/part1-introduction_to_react.json"
+    "/part1/introduction_to_react/": "quizzes/part1-introduction_to_react.json",
+    "/part0/general_info/": "quizzes/part0-general_info.json",
+    "/part0/fundamentals_of_web_apps/": "quizzes/part0-fundamentals_of_web_apps.json",
+    "/part1/java_script/": "quizzes/part1-java_script.json",
+    "/part1/component_state_event_handlers/": "quizzes/part1-component_state_event_handlers.json",
+    "/part1/a_more_complex_state_debugging_react_apps/": "quizzes/part1-a_more_complex_state_debugging_react_apps.json",
+    "/part2/rendering_a_collection_modules/": "quizzes/part2-rendering_a_collection_modules.json",
+    "/part2/forms/": "quizzes/part2-forms.json",
+    "/part2/getting_data_from_server/": "quizzes/part2-getting_data_from_server.json",
+    "/part2/altering_data_in_server/": "quizzes/part2-altering_data_in_server.json",
+    "/part2/adding_styles_to_react_app/": "quizzes/part2-adding_styles_to_react_app.json",
+    "/part3/node_js_and_express/": "quizzes/part3-node_js_and_express.json",
+    "/part3/deploying_app_to_internet/": "quizzes/part3-deploying_app_to_internet.json",
+    "/part3/saving_data_to_mongo_db/": "quizzes/part3-saving_data_to_mongo_db.json",
+    "/part3/validation_and_es_lint/": "quizzes/part3-validation_and_es_lint.json",
+    "/part4/structure_of_backend_application_introduction_to_testing/": "quizzes/part4-structure_of_backend_application_introduction_to_testing.json"
   }
 }

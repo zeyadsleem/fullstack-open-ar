@@ -1,0 +1,53 @@
+{
+  "id": "part3/validation_and_es_lint",
+  "title": "التحقق من الصحة وESLint",
+  "version": 1,
+  "questions": [
+    {
+      "id": "bad-request",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "بأي رمز حالة يستجيب الخادم إذا لم تمتلك الملاحظة خاصية `content`؟",
+      "options": [
+        "400 bad request",
+        "200 ok",
+        "404 not found",
+        "500 internal server error"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إذا لم تمتلك الملاحظة خاصية content، نستجيب للطلب برمز الحالة 400 bad request»."
+    },
+    {
+      "id": "mongoose-validators",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي متحققين مدمجين يوفرهما Mongoose كما تذكر المادة؟",
+      "options": [
+        "`minLength` و `required`",
+        "`unique` و `index`",
+        "`maxLength` و `default`",
+        "`trim` و `lowercase`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«المتحققان minLength وrequired مدمجان وتوفرهما Mongoose. تتيح لنا وظيفة المتحقق المخصص في Mongoose إنشاء متحققين جدد إذا لم يغطِّ أي من المتحققين المدمجين احتياجاتنا»."
+    },
+    {
+      "id": "update-validators",
+      "type": "true-false",
+      "difficulty": 3,
+      "prompt": "أدوات التحقق في mongoose مفعّلة افتراضياً في عمليات التحديث.",
+      "options": [
+        "صحيح",
+        "خطأ"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تنبّه المادة: «في عمليات التحديث، تكون أدوات التحقق في mongoose معطّلة افتراضياً. اقرأ الوثائق لمعرفة كيفية تفعيلها»."
+    }
+  ]
+}
