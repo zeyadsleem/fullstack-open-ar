@@ -1,0 +1,55 @@
+{
+  "id": "part9/react_with_types",
+  "title": "React مع الأنواع",
+  "version": 1,
+  "questions": [
+    {
+      "id": "prop-errors",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "أي أخطاء تتعلق بالـ props تساعد TypeScript في اكتشافها؟",
+      "options": [
+        "تمرير prop إضافي غير مرغوب، ونسيان prop مطلوب، وتمرير prop بنوع خاطئ",
+        "نسيان استيراد React، وعدم استخدام `key`، وترك `console.log`",
+        "أخطاء CSS، وأخطاء الشبكة، وأخطاء قاعدة البيانات",
+        "تسريب الذاكرة، وبطء العرض، وتكرار المفاتيح"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ستساعدنا TypeScript في اكتشاف الأخطاء التالية: محاولة تمرير prop إضافي/غير مرغوب إلى مكوّن، نسيان تمرير prop مطلوب إلى مكوّن، تمرير prop بنوع خاطئ إلى مكوّن»، وتُكتشف في المحرّر فوراً."
+    },
+    {
+      "id": "nonnull-assertion",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا توجد علامة تعجّب بعد `document.getElementById('root')` في ملف `main.tsx`؟",
+      "options": [
+        "لأن العبارة قد تُعيد `null` و`ReactDOM.createRoot` لا يقبل `null`، فالمعامل `!` يؤكد للمترجم أن القيمة ليست `null`",
+        "لأنها تُحوّل العنصر إلى نص",
+        "لأنها تمنع إعادة العرض",
+        "لأنها تستدعي الدالة مرتين"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«السبب في ذلك أن العبارة قد تُعيد القيمة null، لكن ReactDOM.createRoot لا يقبل null كوسيط. وباستخدام معامل !، يمكن تأكيد لمترجم TypeScript أن القيمة ليست null»."
+    },
+    {
+      "id": "proptypes-removed",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما الذي أُزيل في React 19 مما كان يُستخدم سابقاً لتحديد الأنواع المتوقعة لـ props؟",
+      "options": [
+        "الدعم لميزة `prop-types`",
+        "دعم `useState`",
+        "دعم `className`",
+        "دعم المكوّنات الدالية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«في إصدارات React الأقدم، كان من الممكن تعريف الأنواع المتوقعة لـ props المكوّن وتلقّي تحذيرات بشأن عدم تطابق الأنواع باستخدام ميزة prop-types، لكن الدعم لهذا أُزيل في React 19»، والبديل هو TypeScript."
+    }
+  ]
+}

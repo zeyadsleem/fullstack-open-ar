@@ -1,0 +1,55 @@
+{
+  "id": "part10/testing_and_extending_our_application",
+  "title": "اختبار تطبيقنا وتوسيعه",
+  "version": 1,
+  "questions": [
+    {
+      "id": "jest-expo",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما الإعداد المسبق الذي يوفّره Expo لاستخدام Jest في اختبار تطبيق React Native؟",
+      "options": [
+        "`jest-expo`",
+        "`jest-native`",
+        "`expo-test`",
+        "`react-test-renderer`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ولاختبار تطبيق React Native قائم على Expo باستخدام Jest، يوفّر Expo مجموعة من إعدادات Jest على شكل إعداد مسبق jest-expo»، ويُضاف إعداد Jest إلى package.json إلى جانب سكربت test."
+    },
+    {
+      "id": "rn-testing-library",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي مكتبة تُستخدم لاختبار مكوّنات React Native، كالنظير لـ React Testing Library في الويب؟",
+      "options": [
+        "React Native Testing Library، أي `@testing-library/react-native`",
+        "Cypress",
+        "Playwright",
+        "Enzyme"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«هذه المكتبة مناسبة فقط لاختبار تطبيقات React للويب. ولحسن الحظ، يوجد نظير لهذه المكتبة خاص بـReact Native، وهو React Native Testing Library... والخبر السار أن هاتين المكتبتين تتشاركان واجهة برمجية شديدة التشابه»، ومفهوماها الرئيسيان الاستعلامات وإطلاق الأحداث."
+    },
+    {
+      "id": "jest-file-discovery",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يعثر Jest على ملفات اختبارك؟",
+      "options": [
+        "بوضعها في مجلد `tests`، أو استخدام اللاحقة `.test` أو `.spec`، أو ضبط الأنماط العامة يدوياً",
+        "بأن تكون كلها في ملف واحد اسمه `index.js`",
+        "بإضافتها إلى `app.json`",
+        "بأن تحمل اسم المكوّن نفسه دون أي لاحقة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لكي يعثر Jest على ملفات اختبارك، عليك إما وضعها في مجلد tests، أو استخدام اللاحقة .test أو .spec، أو ضبط الأنماط العامة يدوياً»."
+    }
+  ]
+}

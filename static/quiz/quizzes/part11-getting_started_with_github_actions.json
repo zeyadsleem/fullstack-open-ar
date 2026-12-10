@@ -1,0 +1,55 @@
+{
+  "id": "part11/getting_started_with_github_actions",
+  "title": "البدء مع GitHub Actions",
+  "version": 1,
+  "questions": [
+    {
+      "id": "workflow-hierarchy",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يتنظّم سير العمل في GitHub Actions؟",
+      "options": [
+        "سير عمل يحتوي مهمة واحدة على الأقل، وكل مهمة تحتوي خطوات؛ المهام تُشغَّل بالتوازي والخطوات داخل المهمة تُنفَّذ بالتتابع",
+        "سير عمل يحتوي خطوات فقط تُنفَّذ كلها بالتوازي",
+        "كل مهمة تحتوي سير عمل خاصاً بها",
+        "الخطوات تُنفَّذ قبل المهام دائماً"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يجب أن يحدد كل سير عمل مهمة (Job) واحدة على الأقل، تحتوي على مجموعة من الخطوات (Steps) لتنفيذ مهام فردية. تُشغَّل المهام بالتوازي، أما الخطوات في كل مهمة فتُنفَّذ بالتتابع»."
+    },
+    {
+      "id": "workflow-folder",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "أين يجب تحديد أسيار العمل ليتعرّف عليها GitHub؟",
+      "options": [
+        "في مجلد `.github/workflows` داخل المستودع، كل سير عمل في ملف YAML منفصل",
+        "في ملف `package.json`",
+        "في جذر المستودع بملف `workflow.yml` واحد",
+        "في إعدادات الحساب على GitHub"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لكي يتعرف GitHub على أسيار عملك، يجب تحديدها في مجلد .github/workflows داخل مستودعك. كل سير عمل هو ملف منفصل بذاته، ويجب إعداده باستخدام لغة تسلسل البيانات YAML»."
+    },
+    {
+      "id": "yaml-elements",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما العناصر الثلاثة الأساسية في مستند YAML لسير العمل؟",
+      "options": [
+        "`name` و`(on) triggers` و`jobs`",
+        "`steps` و`uses` و`run`",
+        "`name` و`version` و`env`",
+        "`triggers` و`steps` و`secrets`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يحتوي سير العمل الأساسي على ثلاثة عناصر في مستند YAML... name: اسم سير العمل، (on) triggers: الأحداث التي تحفّز تنفيذ سير العمل، jobs: المهام المنفصلة التي سينفذها سير العمل»."
+    }
+  ]
+}

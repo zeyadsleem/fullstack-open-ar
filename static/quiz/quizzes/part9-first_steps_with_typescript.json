@@ -1,0 +1,55 @@
+{
+  "id": "part9/first_steps_with_typescript",
+  "title": "الخطوات الأولى مع TypeScript",
+  "version": 1,
+  "questions": [
+    {
+      "id": "node-ts",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل Node.js بشيفرة TypeScript منذ الإصدار 22.6؟",
+      "options": [
+        "يشغّلها لكنه لا يفهم TypeScript، بل يحذف تعليقات الأنواع ويشغّل شيفرة JavaScript المتبقية، دون أي فحص للأنواع",
+        "يفحص الأنواع ويترجم الشيفرة كما يفعل tsc",
+        "يرفض تشغيل ملفات `.ts`",
+        "يحوّلها إلى ملفات `.js` على القرص"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«منذ الإصدار 22.6... أصبح Node.js قادراً على تشغيل شيفرة TypeScript. في الواقع، لا يفهم Node لغة TypeScript، بل يحذف فقط تعليقات الأنواع ويشغّل شيفرة JavaScript المتبقية. لا يجري Node.js فحصاً للأنواع»، ولذلك يلزم تثبيت حزمة TypeScript للحصول على التجربة الكاملة."
+    },
+    {
+      "id": "noemit",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل الخيار `--noEmit` في مترجم TypeScript؟",
+      "options": [
+        "يخبر المترجم بألا يولّد مخرجات JavaScript، فيشغّل فحص الأنواع فقط",
+        "يمنع طباعة الأخطاء في الطرفية",
+        "يشغّل الشيفرة مباشرة",
+        "يعطّل فحص الأنواع"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يخبر الخيار --noEmit مترجم TypeScript بألا يولّد مخرجات JavaScript. فهو يشغّل فحص الأنواع فقط، دون توليد ملف مترجم»، ولذلك وُضع \"noEmit\": true في tsconfig.json وحُذف المعامل من السكربت."
+    },
+    {
+      "id": "type-module",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل السطر `\"type\": \"module\"` في `package.json`؟",
+      "options": [
+        "يخبر Node.js بمعاملة الملفات كوحدات ES (ESM) بدلاً من وحدات CommonJS، ما يتيح استخدام `import`/`export`",
+        "يمنع استخدام TypeScript في المشروع",
+        "يحدّد إصدار Node المطلوب",
+        "يجعل المترجم يولّد ملفات `.js`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لاحظ أننا عرّفنا \"type\": \"module\" الذي يخبر Node.js بمعاملة الملفات في هذه الحزمة كوحدات ES (ESM) بدلاً من وحدات CommonJS، ما يعني أنه يمكننا استخدام صيغة import/export بدلاً من require»."
+    }
+  ]
+}
