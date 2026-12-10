@@ -1,0 +1,55 @@
+{
+  "id": "part8/fragments_and_subscriptions",
+  "title": "Fragments والاشتراكات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "where-fragments",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين تُعرَّف الـ fragments في GraphQL؟",
+      "options": [
+        "في العميل لا في مخطط GraphQL، ويجب التصريح عنها عندما يستخدمها العميل في الاستعلامات",
+        "في مخطط الخادم فقط",
+        "في قاعدة البيانات",
+        "في ترويسة الطلب"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«الـfragments لا تُعرَّف في مخطط GraphQL، بل في العميل. ويجب التصريح عن الـfragments عندما يستخدمها العميل في الاستعلامات»، ويمكن تعريفها مرة واحدة في متغير وإدراجها في كل استعلام يحتاجها."
+    },
+    {
+      "id": "subscriptions-websockets",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "كيف تختلف الاشتراكات (subscriptions) عن الاستعلامات والـmutations؟",
+      "options": [
+        "بعد إنشاء الاشتراك يستمع التطبيق إلى الخادم الذي يرسل إشعارات للمشتركين، ويستخدم Apollo في الخفاء WebSockets لأن HTTP لا يناسب التواصل المتجه من الخادم إلى المتصفح",
+        "أنها تُرسل بطلب GET بدل POST",
+        "أنها تعمل دون اتصال بالشبكة",
+        "أنها لا تحتاج إلى resolver على الخادم"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أما مع الاشتراكات فالوضع معاكس: فبعد أن ينشئ التطبيق اشتراكاً، يبدأ في الاستماع إلى الخادم. وعندما تحدث تغييرات على الخادم، يرسل إشعاراً إلى كل مشتركيه»، و«يستخدم Apollo في الخفاء WebSockets» لأن HTTP لا يناسب ذلك."
+    },
+    {
+      "id": "express-middleware",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا انتقل الفصل من `startStandaloneServer` إلى `expressMiddleware`؟",
+      "options": [
+        "لأن `startStandaloneServer` لا تسمح بإضافة اشتراكات إلى التطبيق، إذ لم يعد Apollo Server يقدّم دعماً مباشراً للاشتراكات منذ الإصدار 3.0",
+        "لأن `expressMiddleware` أسرع في الاستعلامات",
+        "لأن `startStandaloneServer` لا تدعم HTTPS",
+        "لأن Express مطلوب لقاعدة البيانات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«بدءاً من الإصدار 3.0، لم يعد Apollo Server يقدّم دعماً مباشراً للاشتراكات... لسوء الحظ، لا تسمح startStandaloneServer بإضافة اشتراكات إلى التطبيق، لذا لننتقل إلى الدالة الأقوى expressMiddleware»."
+    }
+  ]
+}

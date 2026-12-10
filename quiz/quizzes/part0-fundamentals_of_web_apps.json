@@ -1,0 +1,53 @@
+{
+  "id": "part0/fundamentals_of_web_apps",
+  "title": "أساسيات تطبيقات الويب",
+  "version": 1,
+  "questions": [
+    {
+      "id": "status-200",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما رمز حالة الاستجابة الذي يُظهر أن طلب المتصفح كان ناجحاً في تطبيق المثال؟",
+      "options": [
+        "200",
+        "301",
+        "404",
+        "500"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "يوضّح تبويب Network أن «الطلب كان ناجحاً لأن استجابة الخادم حملت رمز الحالة 200»."
+    },
+    {
+      "id": "content-type",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "أي ترويسة تخبر المتصفح بأن الاستجابة ملف نصي بصيغة utf-8 ومنسّق بـ HTML؟",
+      "options": [
+        "Content-Type",
+        "Content-Length",
+        "Accept",
+        "User-Agent"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يخبرنا ترويس مهم هو Content-Type بأن الاستجابة ملف نصي بصيغة utf-8 وأن محتوياته منسّقة بـ HTML»، وبهذه الطريقة يعرف المتصفح أنه يعرض صفحة HTML عادية."
+    },
+    {
+      "id": "html-before-image",
+      "type": "true-false",
+      "difficulty": 2,
+      "prompt": "تبدأ صفحة HTML في العرض قبل جلب الصورة من الخادم.",
+      "options": [
+        "صحيح",
+        "خطأ"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تذكر المادة أنه «رغم صعوبة ملاحظة ذلك، تبدأ صفحة HTML في العرض قبل جلب الصورة من الخادم»."
+    }
+  ]
+}

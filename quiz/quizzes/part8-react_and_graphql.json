@@ -1,0 +1,55 @@
+{
+  "id": "part8/react_and_graphql",
+  "title": "React وGraphQL",
+  "version": 1,
+  "questions": [
+    {
+      "id": "relay-vs-apollo",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "أي مكتبتين تذكرها المادة كخيارين جيدين للتواصل بين تطبيق React وخادم GraphQL؟",
+      "options": [
+        "Relay من Facebook وApollo Client، والأكثر شعبية بينهما هو Apollo",
+        "Axios وFetch API",
+        "Redux وZustand",
+        "Playwright وCypress"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«حالياً، هناك خياران جيدان: Relay من Facebook وApollo Client... Apollo هو بالتأكيد الأكثر شعبية بين الاثنين، وسنستخدمه في هذا القسم أيضاً»."
+    },
+    {
+      "id": "usequery-apollo",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الممارسة السائدة حالياً لإجراء الاستعلامات في Apollo Client؟",
+      "options": [
+        "استخدام دالة الخطاف `useQuery`",
+        "إرسال طلبات POST يدوياً في كل مكوّن",
+        "استخدام `useState` و`useEffect` فقط",
+        "استخدام `useMutation` لكل استعلام"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يقدم Apollo Client بضعة بدائل لإجراء الاستعلامات. حالياً، يُعد استخدام دالة الخطاف useQuery هو الممارسة السائدة»، ويعيد كائناً فيه حقول مثل loading وdata."
+    },
+    {
+      "id": "skip-option",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "كيف يُجعل استعلام تفاصيل شخص لا يُنفَّذ إلا عندما يريد المستخدم رؤية التفاصيل؟",
+      "options": [
+        "باستخدام الخيار `skip` مع `useQuery`، فيُجرى الاستعلام فقط إذا كانت للمتغير `nameToSearch` قيمة",
+        "بإيقاف المكوّن عن العرض حتى ينقر المستخدم",
+        "بإنشاء خادم GraphQL ثانٍ",
+        "بتحويل الاستعلام إلى طلب POST يدوي"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لكن في حالتنا يمكننا الاكتفاء بـ useQuery واستخدام الخيار skip، الذي يجعل من الممكن إجراء الاستعلام فقط إذا تحقق شرط محدد... عندما يكون متغير الحالة nameToSearch قيمته null لا يُنفَّذ الاستعلام»، وهناك أيضاً useLazyQuery كبديل."
+    }
+  ]
+}

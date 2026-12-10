@@ -1,0 +1,55 @@
+{
+  "id": "part9/typing_an_express_app",
+  "title": "كتابة تطبيق Express بالأنواع",
+  "version": 1,
+  "questions": [
+    {
+      "id": "official-compiler",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا يُستحسن الانتقال من `ts-node` إلى المترجم الرسمي في مشروع حقيقي؟",
+      "options": [
+        "لأن المترجم الرسمي يولّد ملفات JavaScript من ملفات `.ts` ويحزمها، فلا تحتوي نسخة الإنتاج على شيفرة TypeScript، لأن TS غير قابل للتنفيذ في المتصفحات أو Node",
+        "لأن `ts-node` لا يدعم Express",
+        "لأن المترجم الرسمي يفحص الأنواع بينما `ts-node` لا يفعل",
+        "لأن `ts-node` لا يعمل على Windows"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لن نستخدم ts-node بعد الآن... على المدى الطويل يُستحسن استخدام مترجم TypeScript الرسمي الذي يأتي مع حزمة npm typescript. يولّد المترجم الرسمي ملفات JavaScript من ملفات .ts ويحزمها، بحيث لا تحتوي نسخة الإنتاج المبنية على أي شيفرة TypeScript بعد الآن»."
+    },
+    {
+      "id": "strict-flag",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يعني تفعيل `strict: true` في `tsconfig.json`؟",
+      "options": [
+        "أنه اختصار لعدة خيارات مثل `noImplicitAny` و`strictNullChecks`، توجّه أسلوب كتابة الشيفرة نحو صرامة أكبر",
+        "أنه يمنع استخدام الوحدات",
+        "أنه يولّد الشيفرة المترجمة",
+        "أنه يعطّل فحص الأنواع"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«strict : true هو اختصار لعدة خيارات منفصلة: noImplicitAny, noImplicitThis, alwaysStrict, strictBindCallApply, strictNullChecks, strictFunctionTypes, strictPropertyInitialization... إنها توجّه أسلوب كتابتنا للشيفرة نحو استخدام ميزات TypeScript بصرامة أكبر»."
+    },
+    {
+      "id": "esmoduleinterop",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما وظيفة `esModuleInterop: true`؟",
+      "options": [
+        "يتيح التوافق بين أنماط استيراد وحدات CommonJS وES modules، فيمكن كتابة `import express from 'express'` بدل `import * as express`",
+        "يحوّل كل الوحدات إلى CommonJS",
+        "يمنع استيراد حزم npm",
+        "يجعل TypeScript يولّد ملفات `.d.ts`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يتيح esModuleInterop: true التوافق بين أنماط استيراد وحدات CommonJS وES modules في TypeScript. بدونه، يتطلب استيراد وحدة CommonJS كتابة import * as express from 'express'; ومعه، يمكنك استخدام import express from 'express';»."
+    }
+  ]
+}

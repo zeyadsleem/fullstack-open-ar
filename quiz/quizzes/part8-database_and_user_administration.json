@@ -1,0 +1,55 @@
+{
+  "id": "part8/database_and_user_administration",
+  "title": "قاعدة البيانات وإدارة المستخدمين",
+  "version": 1,
+  "questions": [
+    {
+      "id": "index-role",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما مسؤولية ملف `index.js` بعد إعادة هيكلة الواجهة الخلفية؟",
+      "options": [
+        "منطق بدء التشغيل فقط، وضمان بدء أجزاء التطبيق المختلفة بالترتيب الصحيح",
+        "تعريف مخطط GraphQL",
+        "تعريف منطق الـ resolvers",
+        "تشغيل خادم Apollo مباشرةً"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تعمل index.js كالبرنامج الرئيسي، ومسؤوليتها الوحيدة منطق بدء التشغيل. فهي تضمن بدء أجزاء التطبيق المختلفة بالترتيب الصحيح»، بينما يقع المخطط في schema.js والمنطق في resolvers.js."
+    },
+    {
+      "id": "promise-resolver",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل خادم Apollo عندما يُعيد resolver قيمة promise؟",
+      "options": [
+        "ينتظر حلّ الـ promise ثم يُرسل القيمة التي يُحلّ إليها",
+        "يُرجع الـ promise نفسه إلى العميل",
+        "يرفض الاستعلام",
+        "يحوّل الـ promise إلى نص"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«دوال resolver تُعيد الآن promise، بينما كانت سابقاً تُعيد كائنات عادية. وعندما يُعيد resolver قيمة promise، يُرسل خادم Apollo القيمة التي يُحلّ إليها الـ promise»."
+    },
+    {
+      "id": "double-validation",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا يصف الفصل المتحقق `required: true` في مخطط Mongoose بأنه «زائد فعلاً»؟",
+      "options": [
+        "لأن وجود الحقول مضمون بالفعل عبر GraphQL، لكن من الجيد أيضاً إبقاء التحقق في قاعدة البيانات",
+        "لأن Mongoose يتجاهل هذا المتحقق",
+        "لأن GraphQL لا يدعم الحقول المطلوبة",
+        "لأن قاعدة البيانات تحذف الحقول الفارغة تلقائياً"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إن required: true، الذي يضمن وجود قيمة، زائد فعلاً: فنحن نضمن بالفعل وجود الحقول عبر GraphQL. لكن من الجيد أيضاً إبقاء التحقق في قاعدة البيانات»."
+    }
+  ]
+}

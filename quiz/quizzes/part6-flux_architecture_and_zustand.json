@@ -1,0 +1,55 @@
+{
+  "id": "part6/flux_architecture_and_zustand",
+  "title": "معمارية Flux وZustand",
+  "version": 1,
+  "questions": [
+    {
+      "id": "flux-idea",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الفكرة الأساسية لمعمارية Flux؟",
+      "options": [
+        "تُفصل إدارة حالة التطبيق بالكامل في stores خارجية خارج مكوّنات React، ولا تُغيَّر الحالة مباشرة بل عبر actions محددة",
+        "تُحفظ كل الحالة في المكوّن الجذري وتُمرَّر عبر props",
+        "تُخزَّن الحالة في قاعدة البيانات ويُقرأ منها عند كل عرض",
+        "تُلغى الحالة وتُستبدل بطلبات الخادم"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«في Flux، تُفصَل إدارة حالة التطبيق بالكامل في stores خارجية خارج مكوّنات React. ولا تُغيَّر الحالة في store مباشرة، بل عبر actions محددة تُنشأ لهذا الغرض»، وعندما يُرسَل action ويغيّر الحالة تُعاد عرض الواجهات."
+    },
+    {
+      "id": "selectors",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تسترجع مكوّنات التطبيق قيمة أو دالة من store في Zustand؟",
+      "options": [
+        "عبر دالة الـstore التي ينشئها `create` مع محدّدات (selectors) مثل `state => state.counter`",
+        "عبر `props` تُمرَّر من المكوّن الجذري",
+        "عبر `localStorage`",
+        "عبر طلب HTTP إلى الخادم"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكن لمكوّنات التطبيق الوصول إلى القيم والدوال المعرّفة في الحالة عبر دالة useCounterStore المعرّفة باستخدام create في Zustand. ويستخدم مكوّن App المحدّدات (selectors) لاسترجاع قيمة counter ودالة increment من الحالة»."
+    },
+    {
+      "id": "where-set-comes-from",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "من أين تأتي الدالة `set` المستخدمة داخل دوال الحالة في Zustand؟",
+      "options": [
+        "دالة مساعدة توفّرها دالة `create` وتمرّرها تلقائياً للدالة الممرَّرة كمعامل، فلا حاجة لاستيرادها",
+        "من مكتبة `react`",
+        "من `useState` في المكوّن",
+        "من `store.js` يدوياً"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إنها دالة مساعدة توفّرها دالة create في Zustand، وتُستخدم لتحديث الحالة. تستدعي create الدالة الممرَّرة إليها كمعامل وتمرّر لها set تلقائياً. لا تحتاج إلى استدعائها أو استيرادها بنفسك؛ يتولى Zustand ذلك»."
+    }
+  ]
+}
