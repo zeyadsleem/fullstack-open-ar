@@ -1,0 +1,6 @@
+{
+  "host": ".course-content",
+  "quizzes": {
+    "/part1/introduction_to_react/": "quizzes/part1-introduction_to_react.json"
+  }
+}

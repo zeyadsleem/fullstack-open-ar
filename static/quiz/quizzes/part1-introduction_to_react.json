@@ -1,0 +1,53 @@
+{
+  "id": "part1/introduction_to_react",
+  "title": "مقدمة إلى React",
+  "version": 1,
+  "questions": [
+    {
+      "id": "root-element",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "في أي عنصر من `index.html` يعرض React المكوّن `App`؟",
+      "options": [
+        "`<div id=\"root\">`",
+        "`<body>`",
+        "`<head>`",
+        "`<script type=\"module\">`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "السطر `ReactDOM.createRoot(document.getElementById('root')).render(<App />)` يعرض محتوى المكوّن داخل الـdiv الذي يحمل المعرّف root."
+    },
+    {
+      "id": "createroot",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا يفعل `ReactDOM.createRoot(...).render(<App />)`؟",
+      "options": [
+        "يعرّف المكوّن `App` فقط",
+        "يعرض محتوى `App` داخل العنصر الجذري",
+        "يحمّل `index.html` من الخادم",
+        "ينشئ ملف `main.jsx` جديدًا"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "الدالة تنشئ جذر React على عنصر الصفحة ثم تعرض المكوّن داخله."
+    },
+    {
+      "id": "props-object",
+      "type": "true-false",
+      "difficulty": 1,
+      "prompt": "تُمرَّر البيانات إلى مكوّن React عبر props، ويستقبلها كائن واحد حقوله تقابل الـprops المحددة.",
+      "options": [
+        "صحيح",
+        "خطأ"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "دالة المكوّن تأخذ معامل `props`، وهو كائن حقوله تقابل كل prop يحددها مستخدم المكوّن."
+    }
+  ]
+}
